@@ -1,0 +1,33 @@
+/* Página de precios (no indexada). */
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:#fff;font-family:"Poppins",sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.15;font-weight:600}
+.wrap{width:min(1240px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;border-bottom:1px solid #303030}
+.button{display:inline-block;background:#d91f30;border-radius:6px;padding:12px 22px;font-size:14px;font-weight:500}
+.button:hover{background:#ba1727}
+a:focus-visible{outline:3px solid #f04452;outline-offset:4px}
+.hero{padding-block:72px 24px}
+.hero h1{font-size:clamp(54px,10vw,120px);letter-spacing:-.05em}
+.hero h1 span,.eyebrow{color:#f04452}
+.hero p,.intro,.desc{color:#b3b3b3}
+.hero p{max-width:560px;margin-top:12px}
+section{padding-block:48px}
+.eyebrow{font-size:13px;font-weight:600}
+h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;margin:6px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.subtitle{font-size:17px;margin-top:32px}
+.subtitle+.grid{margin-top:14px}
+.card{display:flex;flex-direction:column;gap:14px;background:#1c1c1c;border:1px solid #303030;border-radius:10px;padding:26px}
+.card h3{font-size:19px}
+.price{font-size:27px;font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.price small{font-size:13px;font-weight:500;color:#b3b3b3}
+.desc{font-size:14px}
+ul{margin:0;padding-left:18px;font-size:14px}
+li{margin-bottom:6px}
+li::marker{color:#f04452}
+.note{margin-top:auto;padding-top:14px;border-top:1px solid #303030;font-size:13px;color:#b3b3b3}
+.terms ul{margin:16px 0 28px;max-width:760px}
+.foot{padding-block:28px;border-top:1px solid #303030;font-size:13px;color:#b3b3b3}
